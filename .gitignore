@@ -1,0 +1,9 @@
+# Safety audit output
+safety-audit.html
+
+# Redact working files
+redact-preview.txt
+
+# Python
+__pycache__/
+*.pyc
